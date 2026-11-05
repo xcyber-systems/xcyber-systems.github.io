@@ -1,12 +1,19 @@
 ---
-layout: post
-title:  "Translating Intent: Fine-Tuning a 270M Parameter Model for Nmap"
-author: "steve george"
+title: "Translating Intent: Fine-Tuning a 270M Parameter Model for Nmap"
+date: 2026-08-23
+authors:
+  - steve
+categories:
+  - AI Systems
+  - AI Security
+description: "Fine-tuning Google's Gemma-3-270M-IT for 100% offline, CPU-friendly Nmap command translation with 90% strict accuracy."
 ---
 
 In the landscape of artificial intelligence, a common assumption reigns: for a model to handle precise, structured syntax translation, it needs billions of parameters. Conventional wisdom suggests that tiny models are too "forgetful" or prone to hallucination for technical workflows.
 
 This experiment challenges that paradigm. By fine-tuning Google's **Gemma-3-270M-IT** model specifically on Nmap syntax, I built a 100% offline, CPU-friendly command translator that achieves **90.00% strict accuracy**—packaged into a portable shell with real-time output parsing and target-aware tab completion.
+
+<!-- more -->
 
 It illustrates a profound shift: we are moving away from huge, general-purpose cloud endpoints towards hyper-specialized, local assistants that run in milliseconds on standard CPU cores.
 

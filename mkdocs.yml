@@ -1,0 +1,86 @@
+site_name: xcyber systems
+site_url: https://xcyber.systems/
+site_description: "Steve George's personal blog on AI systems, AI safety, and AI security."
+site_author: Steve George
+copyright: "Copyright &copy; Steve George"
+
+repo_name: xcyber-systems/xcyber-systems.github.io
+repo_url: https://github.com/xcyber-systems/xcyber-systems.github.io
+
+theme:
+  name: material
+  logo: assets/images/logo.svg
+  favicon: assets/images/logo.svg
+  language: en
+  palette:
+    # Slate / Dark scheme (default)
+    - scheme: slate
+      primary: black
+      accent: cyan
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+    # Default / Light scheme
+    - scheme: default
+      primary: white
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+  font:
+    text: Inter
+    code: JetBrains Mono
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.tabs
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+nav:
+  - Home: index.md
+  - About: about.md
+
+plugins:
+  - search
+  - blog:
+      blog_dir: .
+      post_readtime: true
+      categories: true
+      archive: true
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.tabbed:
+      alternate_style: true
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+
+extra_css:
+  - stylesheets/extra.css
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/xcyber-systems
+      name: GitHub
+    - icon: fontawesome/solid/envelope
+      link: mailto:steve.george.ie@outlook.com
+      name: Email
